@@ -1,0 +1,5 @@
+A_Systematic_Survey_of_Remote_Sensing_Image_Captioning.pdf https://share.google/Diwe9tS0hUljv54hA 
+2312.10905v1.pdf https://share.google/NyK1Qu5tQgeodR0PY 
+Cross-Modal Retrieval and Semantic Refinement for Remote Sensing Image Captioning https://share.google/MiO4ceM5fyxZFM5Xe 
+Results of ablation experiment based on different remote sensing image... | Download Scientific Diagram https://share.google/zsKV5DFy9O11dGLDS 
+Full article: Region-guided transformer for remote sensing image captioning https://share.google/eEuOY0P3PdFt3aEzL 
